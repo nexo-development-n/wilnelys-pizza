@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wilnely's Pizza Food Truck — La Mejor Pizza de Aguadilla</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pink:#e0218a; --blue:#1b2a6b; --dark:#0f1230; --red:#e5303c;
+  --cream:#fff8f0; --gold:#ffc531;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:var(--cream);color:var(--dark);line-height:1.6}
+.demo-banner{background:var(--dark);color:var(--gold);text-align:center;font-size:13px;padding:7px 12px;letter-spacing:.4px}
+.hero{background:linear-gradient(135deg,var(--blue) 0%,#3a1c71 55%,var(--pink) 100%);color:#fff;text-align:center;padding:52px 20px 44px;position:relative;overflow:hidden}
+.hero .truck{width:min(560px,92%);border-radius:18px;border:4px solid rgba(255,255,255,.35);box-shadow:0 18px 50px rgba(0,0,0,.45);margin-bottom:26px}
+.hero h1{font-size:clamp(30px,6vw,52px);font-weight:800;line-height:1.15;text-shadow:0 3px 14px rgba(0,0,0,.4)}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:clamp(15px,2.6vw,19px);opacity:.95;max-width:620px;margin:14px auto 26px}
+.cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 30px;border-radius:50px;font-weight:700;font-size:16px;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.btn-wa{background:#25d366;color:#fff}
+.btn-menu{background:rgba(255,255,255,.16);color:#fff;border:2px solid #fff}
+section{padding:54px 20px;max-width:1060px;margin:0 auto}
+h2.section-title{text-align:center;font-size:clamp(24px,4.5vw,36px);font-weight:800;color:var(--blue);margin-bottom:8px}
+.section-sub{text-align:center;color:#666;margin-bottom:34px}
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.offer{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 8px 26px rgba(15,18,48,.10);border-top:5px solid var(--red)}
+.offer .offer-body{padding:20px 22px}
+.offer h3{color:var(--red);font-size:19px;margin-bottom:6px}
+.offer p{color:#555;font-size:14.5px}
+.offer .price{font-size:30px;font-weight:800;color:var(--blue);margin-top:10px}
+.offer img{width:100%;display:block}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.menu-item{background:#fff;border-radius:14px;padding:22px;box-shadow:0 6px 20px rgba(15,18,48,.08);border-left:5px solid var(--pink)}
+.menu-item h4{color:var(--blue);font-size:17px;margin-bottom:4px}
+.menu-item p{color:#666;font-size:14px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;box-shadow:0 6px 18px rgba(15,18,48,.12)}
+.info-band{background:var(--blue);color:#fff;border-radius:20px;padding:38px 30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px}
+.info-band h3{color:var(--gold);font-size:17px;margin-bottom:8px}
+.info-band p{font-size:15px;opacity:.95}
+.info-band a{color:#fff;font-weight:600}
+footer{background:var(--dark);color:#bbb;text-align:center;padding:26px 16px;font-size:13.5px}
+footer .brand{color:var(--pink);font-weight:700}
+.wa-float{position:fixed;bottom:22px;right:22px;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:28px;box-shadow:0 8px 22px rgba(0,0,0,.3);z-index:50}
+</style>
+</head>
+<body>
+<div class="demo-banner">Demostración creada por NEXO — versión preliminar</div>
+
+<header class="hero">
+  <img class="truck" data-b64="logo.b64" alt="Wilnely's Pizza Food Truck">
+  <h1>Wilnely's Pizza <span>Food Truck</span></h1>
+  <p>La Mejor Pizza de Aguadilla: pizza keto, calzones, rolitos, lasañas y ofertas todos los días. Con el sabor y calidad que nos distingue.</p>
+  <div class="cta-row">
+    <a class="btn btn-wa" href="https://wa.me/19393239265?text=Hola!%20Quiero%20ordenar%20pizza" target="_blank" rel="noopener">Ordena por WhatsApp</a>
+    <a class="btn btn-menu" href="#menu">Ver el menú</a>
+  </div>
+</header>
+
+<section id="ofertas">
+  <h2 class="section-title">Ofertas de la Semana</h2>
+  <p class="section-sub">Aprovecha estas ofertas disponibles ahora en el truck</p>
+  <div class="offers">
+    <div class="offer">
+      <img data-b64="w0.b64" alt="Ofertas de Wilnely's Pizza">
+      <div class="offer-body">
+        <h3>Oferta de la Semana</h3>
+        <p>Pizza grande de vegetales + 1 botellón de soda</p>
+        <div class="price">$19.99</div>
+      </div>
+    </div>
+    <div class="offer">
+      <div class="offer-body">
+        <h3>Oferta Diaria</h3>
+        <p>1 pizza grande con 1 ingrediente + 1 botellón de soda. Todos los días, todos los ingredientes favoritos: pepperoni, jamón, vegetales y más.</p>
+        <div class="price">$14.00</div>
+      </div>
+    </div>
+    <div class="offer">
+      <div class="offer-body">
+        <h3>Pizza Keto</h3>
+        <p>Nuestra famosa pizza keto: baja en carbohidratos, con todo el sabor de siempre. Perfecta para tu estilo de vida.</p>
+        <div class="price">Pregúntanos</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <h2 class="section-title">Nuestro Menú</h2>
+  <p class="section-sub">Ordena al 939-323-9265 o por WhatsApp</p>
+  <div class="menu-grid">
+    <div class="menu-item"><h4>Pizzas</h4><p>Grandes y personales, con tus ingredientes favoritos: pepperoni, jamón, vegetales, queso extra y más.</p></div>
+    <div class="menu-item"><h4>Pizza Keto</h4><p>La favorita de la casa, baja en carbohidratos.</p></div>
+    <div class="menu-item"><h4>Calzones</h4><p>Rellenos y horneados al momento.</p></div>
+    <div class="menu-item"><h4>Rolitos</h4><p>Crujientes por fuera, suaves por dentro.</p></div>
+    <div class="menu-item"><h4>Lasañas</h4><p>Receta casera, porciones generosas.</p></div>
+    <div class="menu-item"><h4>Botellones y Sodas</h4><p>Para acompañar tu orden.</p></div>
+  </div>
+</section>
+
+<section id="fotos">
+  <h2 class="section-title">Directo del Truck</h2>
+  <p class="section-sub">Así se ve (y sabe) Wilnely's</p>
+  <div class="gallery">
+    <img data-b64="w1.b64" alt="Pizza Wilnely's">
+    <img data-b64="w2.b64" alt="Pizza Wilnely's">
+    <img data-b64="w3.b64" alt="Pizza Wilnely's">
+    <img data-b64="w4.b64" alt="Pizza Wilnely's">
+    <img data-b64="w5.b64" alt="Pizza Wilnely's">
+    <img data-b64="w7.b64" alt="Pizza Wilnely's">
+  </div>
+</section>
+
+<section>
+  <div class="info-band">
+    <div>
+      <h3>Ubicación</h3>
+      <p>Estacionamiento de Supermercados Famcoop<br>Aguadilla, Puerto Rico 00603</p>
+    </div>
+    <div>
+      <h3>Horario</h3>
+      <p>Todos los días<br>2:00 PM – 10:00 PM</p>
+    </div>
+    <div>
+      <h3>Órdenes</h3>
+      <p>Teléfono: <a href="tel:+19393239265">939-323-9265</a><br>
+      WhatsApp: <a href="https://wa.me/19393239265" target="_blank" rel="noopener">939-323-9265</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p><span class="brand">Wilnely's Pizza Food Truck</span> · Aguadilla, Puerto Rico</p>
+  <p>Síguenos en Facebook para ofertas y anuncios</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/19393239265?text=Hola!%20Quiero%20ordenar%20pizza" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+
+<script>
+(async function(){
+  const imgs=document.querySelectorAll('img[data-b64]');
+  await Promise.all(Array.from(imgs).map(async img=>{
+    try{
+      const r=await fetch(img.dataset.b64);
+      const t=await r.text();
+      const bin=atob(t.trim());
+      const bytes=new Uint8Array(bin.length);
+      for(let i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
+      img.src=URL.createObjectURL(new Blob([bytes],{type:'image/jpeg'}));
+    }catch(e){ img.alt='Foto no disponible'; }
+  }));
+})();
+</script>
+</body>
+</html>
